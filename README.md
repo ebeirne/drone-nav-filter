@@ -24,9 +24,10 @@ sensor data and true positions are real. The position fixes are simulated, so fa
 
 - **Slow drift.** If the position source slides away slowly, the filter misses it in 37% of runs. With one position
   source there may be no way to tell. The real fix is a second, independent sensor.
-- **Late fixes, sensor gaps and slow drift.** The checks make accuracy worse here than having no checks. When fixes
-  arrive late, 88% of runs stay within 1 m, against 99% for the basic filter. For sensor gaps it's 95.5% against 97.4%,
-  and on one recording (V2_01) it missed its 95% target with 93.3%.
+- **Late fixes, missing data and slow drift.** The checks make accuracy worse here than having no checks. When fixes
+  arrive late, 88% of runs stay within 1 m, against 99% for the basic filter. When fixes drop out, it's 95.5% against
+  97.4%, and on one recording (V2_01) it missed its 95% target with 93.3%. For gaps in the motion sensor it's 59% against
+  65%, and it missed the target on all three.
 - **False alarms.** 6% of runs with no fault raised an alarm. The target was 1%.
 - **Overconfidence.** The real error variance is about twice what the filter reports.
 - After a fault, the filter stays flagged for 60 seconds on purpose. That caution explains part of the 4.2%.
