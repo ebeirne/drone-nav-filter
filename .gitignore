@@ -1,0 +1,8 @@
+data/euroc_raw/
+data/euroc/
+*.exe
+*.pdb
+__pycache__/
+results/sweep.csv
+results/s4.csv
+results/exp.csv
